@@ -1,4 +1,4 @@
-const CACHE_VERSION = "1.4.12";
+const CACHE_VERSION = "1.4.13";
 const CACHE_NAME = `aure-handball-${CACHE_VERSION}`;
 const MUSIKK_CACHE_NAME = "aure-handball-musikk";
 
@@ -39,6 +39,7 @@ const FILER = [
     "./logoer/kyrksaterora.png",
     "./logoer/leik.png",
     "./logoer/lensvik.png",
+    "./logoer/meldal.png",
     "./logoer/melhus.png",
     "./logoer/midsund.png",
     "./logoer/ntnui.png",
