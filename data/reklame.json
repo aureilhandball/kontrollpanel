@@ -37,7 +37,7 @@
         "pause"
       ],
       "varighet": 20,
-      "aktiv": true,
+      "aktiv": false,
       "rekkefolge": 30
     },
 
