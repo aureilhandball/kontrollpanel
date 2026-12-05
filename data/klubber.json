@@ -3,18 +3,6 @@
     "navn": "Aure",
     "logo": "logoer/aure.png"
     },
-    {
-    "navn": "Træff",
-    "logo": "logoer/traeff.png"
-    },
-    {
-	"navn": "Molde",
-	"logo": "logoer/molde.png"
-    },
-    {
-	"navn": "Kristiansund",
-	"logo": "logoer/khk.png"
-    },
 	{
 	"navn": "Aksla",
 	"logo": "logoer/aksla.png"
@@ -67,6 +55,10 @@
 	"navn": "Klæbu",
 	"logo": "logoer/klabu.png"
     },
+    {
+	"navn": "Kristiansund",
+	"logo": "logoer/khk.png"
+    },
 	{
 	"navn": "Kyrksæterøra",
 	"logo": "logoer/kyrksaterora.png"
@@ -80,12 +72,20 @@
 	"logo": "logoer/lensvik.png"
     },
 	{
+	"navn": "Meldal",
+	"logo": "logoer/meldal.png"
+    },
+	{
 	"navn": "Melhus",
 	"logo": "logoer/melhus.png"
     },
 	{
 	"navn": "Midsund",
 	"logo": "logoer/midsund.png"
+    },
+	{
+	"navn": "Molde",
+	"logo": "logoer/molde.png"
     },
 	{
 	"navn": "NTNUI",
@@ -138,6 +138,10 @@
 	{
 	"navn": "Tiller",
 	"logo": "logoer/tiller.png"
+    },
+	{
+    "navn": "Træff",
+    "logo": "logoer/traeff.png"
     },
 	{
 	"navn": "Trønder-Lyn",
